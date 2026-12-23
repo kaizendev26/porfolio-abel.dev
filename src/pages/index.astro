@@ -9,18 +9,18 @@ import ProfileCheck from "@/components/icons/ProfileCheck.astro"
 import Projects from "@/components/Projects.astro"
 import SectionContainer from "@/components/SectionContainer.astro"
 import Hero from "@/components/Hero.astro"
+import Skills from "@/components/Skills.astro"
+import SystemIcon from "@/components/icons/System.astro"
 import TitleSection from "@/components/TitleSection.astro"
 ---
 
 <Layout
-  title="Porfolio de abeldev - Desarrollador y Programador Web"
-  description=""
+  title="Abel Rivera | Desarrollador Web Full Stack"
+  description="Portafolio de Abel Rivera, desarrollador web full stack con 7 años de experiencia en JavaScript, Node.js, AWS e integración de IA."
 >
   <main class="px-4">
     <SectionContainer class="py-16 md:py-36">
-      <Hero>
-      </slot>
-    </Hero>
+      <Hero />
     </SectionContainer>
     <div class="space-y-24">
     <SectionContainer id="experiencia">
@@ -31,12 +31,20 @@ import TitleSection from "@/components/TitleSection.astro"
       <Experience />
     </SectionContainer>
 
+    <SectionContainer id="habilidades">
+      <TitleSection class="mb-6">
+        <SystemIcon class="size-8" />
+        Habilidades técnicas
+      </TitleSection>
+      <Skills />
+    </SectionContainer>
+
     <SectionContainer id="proyectos">
       <TitleSection class="mb-2">
         <CodeIcon class="size-7" />
         Proyectos
       </TitleSection>
-      <span class="text-gray-600 dark:text-white">Algunos de los proyectos en los que estoy actualmente trabajando</span>
+      <span class="text-gray-600 dark:text-white">Algunos de los proyectos que he desarrollado</span>
       <Projects />
     </SectionContainer>
 

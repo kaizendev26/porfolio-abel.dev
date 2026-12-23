@@ -1,37 +1,59 @@
 ---
 import ExperienceItem from "./ExperienceItem.astro"
+
 const EXPERIENCE = [
   {
-    date: "Actualmente...",
-    title: "Desarrollador Web Frelance",
-    company: "",
-    description:
-      `Desarrolle varias aplicaciones web, incluyendo una aplicación de repetición 
-                espaciada inspirada en Anki y un sistema de gestión de inventarios para un negocio 
-                de alimentos.
-                Utilicé tecnologías como JavaScript, Node.js, Express.js y MySQL, enfocándome en 
-                crear soluciones escalables y eficientes para mejorar la operativa de los negocios.`,
-    link: "",
+    date: "Marzo 2025 — Actualidad",
+    title: "Software Developer",
+    company: "Aseguratec LLC",
+    location: "Puerto Rico (remoto)",
+    highlights: [
+      "Desarrollo herramientas web internas para los equipos de operación, con flujos distintos por línea de negocio y producto, usando Node.js, Express.js, Angular y MySQL.",
+      "Diseño y construyo APIs REST y modelos de datos, con reintentos, operaciones idempotentes y paginación por cursor.",
+      "Implemento funciones en tiempo real con WebSockets y Socket.io, como chats y notificaciones.",
+      "Integro servicios de AWS, como S3 y Bedrock, y plataformas de terceros, como Chatwoot, mediante APIs y webhooks.",
+      "Automatizo procesos con n8n y modelos de lenguaje (LLM).",
+      "Participo en la creación de servidores MCP (Model Context Protocol) que conectan herramientas internas con modelos de IA, y en la integración de servicios de voz con IA.",
+    ],
   },
   {
-    date: "Noviembre 2022",
-    title: "Desarrollador Web remoto",
-    company: "Coopel, Monterrey,NL",
-    description:
-      `Implemente la corrección de errores y el desarrollo de nuevas funcionalidades para 
-            la cadena de suministro, tanto en la tienda online como en la tienda física, utilizando 
-            tecnologías como Angular.`,
+    date: "2023 — Actualidad",
+    title: "Desarrollador Web Freelance",
+    highlights: [
+      "Desarrollo aplicaciones web completas, de la base de datos a la interfaz, con JavaScript, React, Node.js, Express.js y MySQL.",
+      "Proyecto actual: sistema de gestión para reposterías con recetas, costos, cotizaciones, pedidos, y roles y permisos por usuario.",
+    ],
+    link: "/#proyectos",
+    linkText: "Ver proyectos",
+  },
+  {
+    date: "Febrero 2023 — Julio 2024",
+    title: "Desarrollador Web y Gerente",
+    company: "Restaurantes Brazza y Fogo / La Casa del Buffet",
+    location: "Tampico y Ciudad Madero",
+    highlights: [
+      "Desarrollé soluciones digitales para la operación de un grupo de 4 restaurantes, a la par de la gerencia de una sucursal con más de 10 personas.",
+      "Creé un sistema digital interno de control de inventarios que sustituyó el registro manual y redujo casi 90 % el tiempo del proceso.",
+    ],
+  },
+  {
+    date: "Noviembre 2022 — Febrero 2023",
+    title: "Desarrollador Web",
+    company: "Coppel",
+    location: "Monterrey, Nuevo León (remoto)",
+    highlights: [
+      "Corregí errores y desarrollé funcionalidades nuevas con Angular para la cadena de suministro, tanto de la tienda en línea como de las tiendas físicas.",
+    ],
   },
   {
     date: "Septiembre 2017 — Enero 2021",
     title: "Desarrollador Web",
     company: "ADINCO SA de CV",
-    description:
-              `Desarrollé y mantuve un sistema de E-Commerce para el sector energético, 
-                utilizando tecnologías como: JavaScript, C#, SQL Server, y Angular.
-                Optimicé la comunicación con el servidor utilizando JavaScript y AJAX, mejorando 
-                significativamente la velocidad de respuesta y la eficiencia en el manejo de 
-                peticiones asíncronas.`,
+    location: "Ciudad Madero, Tamaulipas",
+    highlights: [
+      "Desarrollé y mantuve un sistema de e-commerce para el sector energético con JavaScript, Angular, C# y SQL Server.",
+      "Optimicé la comunicación con el servidor mediante peticiones asíncronas (AJAX), lo que mejoró la velocidad de respuesta.",
+    ],
   },
 ]
 ---
@@ -39,7 +61,7 @@ const EXPERIENCE = [
 <ol class="relative mt-16">
   {
     EXPERIENCE.map((experience) => (
-      <li class="">
+      <li>
         <ExperienceItem {...experience} />
       </li>
     ))

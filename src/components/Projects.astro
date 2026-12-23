@@ -25,7 +25,7 @@ const TAGS = {
     icon: Css,
   },
   javascript:{
-    name: "Javascript",
+    name: "JavaScript",
     class: "bg-white text-black",
     icon: Javascript,
   },
@@ -45,7 +45,7 @@ const TAGS = {
     icon: Express,
   },
   MYSQL: {
-    name: "Mysql",
+    name: "MySQL",
     class: "bg-white border text-black",
     icon: Mysql,
   },
@@ -88,10 +88,10 @@ const PROJECTS = [
     status: "complete"
   },
   {
-    title: "Gestion de reposteria",
+    title: "Gestión de repostería",
     description:
-      "Aplicación integral para la gestión de negocios de repostería, diseñada para crear recetas, calcular costos y establecer precios de venta de manera precisa y eficiente",
-    // github: "https://github.com/kaizendev26/api.flashcards-app",
+      "Sistema de gestión para reposterías: recetas, costos, cotizaciones, pedidos, y roles y permisos por usuario.",
+    link: "https://mireposteria.app/",
     image: "/projects/reposteria.webp",
     tags: [TAGS.REACT, TAGS.NODE, TAGS.EXPRESS, TAGS.MYSQL],
     status: "in progress"
@@ -115,7 +115,7 @@ const PROJECTS = [
           ""
         )
       }
-      <img alt="" class={`object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105`} loading="lazy" src={image} />
+      <img alt={`Captura de ${title}`} class={`object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105`} loading="lazy" src={image} />
     </div>
   </div>
 
@@ -124,7 +124,7 @@ const PROJECTS = [
       {title}
     </h3>
     <div class="flex flex-wrap mt-2">
-      <ul class="flex flex-row mb-2 gap-x-2">
+      <ul class="flex flex-wrap mb-2 gap-2">
           {tags.map((tag) => (
             <li>
               <span
@@ -142,14 +142,13 @@ const PROJECTS = [
           {github && (
             <LinkButton href={github}>
               <GitHub class="size-6" />
-              Code
-              
+              Código
             </LinkButton>
           )}
           {link && (
             <LinkButton href={link}>
               <Link class="size-4" />
-              Preview
+              Ver demo
             </LinkButton>
           )}
         </footer>
